@@ -227,7 +227,7 @@ Certified competency units cover visual direction, visual asset creation, and mu
 
 - **HIMASTI** (Information Systems student association) — Creative Innovation Division, event operator
 - **UKM Coding** — PRP staff
-- **DECOMPE** — IT & Logistics
+- **DECOMPE** — Operator (IT & Logistics Officer / Pitchdeck Operator, DECOMPE 4.0)
 - **Registered Copyright (Surat Pencatatan Ciptaan), 2026** — digital-footprint and hoax-detection training material for Panti Al Hasanat
 - **CTF Participant** — Waskita Manunggal Siber 2026
 - **Smart Scholarship (Beasiswa Cerdas), Cyber University** — invitation-path scholarship recipient, 2024
@@ -252,7 +252,7 @@ If your team values people who can both build a feature and think about how it c
 
 - **Security writeups** — I publish sanitized case studies, checklists, and responsible-disclosure notes so other students can learn from real findings: [security-writeups](https://github.com/fakhrasy/security-writeups).
 - **Coursework in the open** — cleaned-up, documented university projects (QR research, credit scoring, Django, CodeIgniter) as standalone repositories.
-- **Campus community** — HIMASTI creative innovation division, UKM Coding PRP staff, DECOMPE IT & logistics, and weekly Digital Entrepreneur news writing.
+- **Campus community** — HIMASTI creative innovation division, UKM Coding PRP staff, DECOMPE operator (IT & logistics / pitchdeck), and weekly Digital Entrepreneur news writing.
 - **Next** — contribute to open-source security tooling and documentation.
 
 ## Roadmap
