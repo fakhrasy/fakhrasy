@@ -226,6 +226,7 @@ Selected university coursework, cleaned up and documented as standalone reposito
 - **Registered Copyright (Surat Pencatatan Ciptaan), 2026** — digital-footprint and hoax-detection training material for Panti Al Hasanat
 - **CTF Participant** — Waskita Manunggal Siber 2026
 - **Smart Scholarship (Beasiswa Cerdas), Cyber University** — invitation-path scholarship recipient, 2024
+- **BNSP Certificate of Competence, Graphic Designer** — Junior Graphic Design Operator scheme, LSP SMK Negeri 51 Jakarta, issued May 2024, valid until May 2027
 
 ## What I'm Looking For
 
