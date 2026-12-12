@@ -8,7 +8,7 @@
 
 <p>
   <a href="mailto:fakhrasy12@gmail.com"><img src="https://img.shields.io/badge/Email-fakhrasy12%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/fakhri-rasyid-015b1929b/"><img src="https://img.shields.io/badge/LinkedIn-Fakhri%20Rasyid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/fakhri-rasyid/"><img src="https://img.shields.io/badge/LinkedIn-Fakhri%20Rasyid-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/fakhrasy"><img src="https://img.shields.io/badge/GitHub-fakhrasy-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://zetaapp.my.id"><img src="https://img.shields.io/badge/Live%20App-zetaapp.my.id-CC2222?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ZETA live app" /></a>
 </p>
@@ -24,7 +24,7 @@
 
 ## Quick Summary for Recruiters
 
-> Information Systems and Technology student at **Cyber University** (2024–present, **GPA 3.89/4.00**) focused on **web application security and penetration testing**, with production-style full-stack experience building and shipping **ZETA**, a live super-app. Open to **internship and entry-level roles in cybersecurity and full-stack development**.
+> Information Systems and Technology student at **Cyber University** (2024–present, **GPA 3.88/4.00**) focused on **web application security and penetration testing**, with production-style full-stack experience building and shipping **ZETA**, a live super-app. Open to **internship and entry-level roles in cybersecurity and full-stack development**.
 
 | Focus | Evidence |
 | --- | --- |
@@ -33,6 +33,16 @@
 | Security exposure | Company visit to **BSSN** (Indonesia's National Cyber and Crypto Agency) |
 | Secure development | Committee, **Building Secure Software** webinar (2026) |
 | Full-stack delivery | **ZETA** super-app live at [zetaapp.my.id](https://zetaapp.my.id), 24+ releases |
+
+<div align="center">
+
+![CVSS](https://img.shields.io/badge/Critical%20Finding-CVSS%209.8-CC2222?style=for-the-badge)
+![Use Cases](https://img.shields.io/badge/ZETA-43%20Use%20Cases-8B0000?style=for-the-badge)
+![Entities](https://img.shields.io/badge/Data%20Model-27%20Entities-F5C542?style=for-the-badge)
+![Releases](https://img.shields.io/badge/Shipped-24%2B%20Releases-2EA44F?style=for-the-badge)
+![GPA](https://img.shields.io/badge/GPA-3.88%2F4.00-1F6FEB?style=for-the-badge)
+
+</div>
 
 ## Table of Contents
 
@@ -43,9 +53,14 @@
 - [Experience](#experience)
 - [Security Methodology](#security-methodology)
 - [Case Study: ZETA Super-App](#case-study-zeta-super-app)
+- [Featured Projects](#featured-projects)
 - [Projects](#projects)
+- [Coursework Projects](#coursework-projects)
 - [Education](#education)
 - [Organizations & Honors](#organizations--honors)
+- [What I'm Looking For](#what-im-looking-for)
+- [Currently Learning](#currently-learning)
+- [Open Source & Community](#open-source--community)
 - [Roadmap](#roadmap)
 - [GitHub Analytics](#github-analytics)
 - [FAQ](#faq)
@@ -159,17 +174,48 @@ ZETA is a super-app I built solo to learn how large consumer platforms work end 
 - **Engineering:** CodeIgniter 4 REST backend, React + TypeScript frontend, SQLite, MapLibre maps, automated frontend and PHPUnit tests, 24+ versioned releases.
 - **Security lens:** every role boundary, checkout state transition, and payment simulation was designed with abuse cases in mind — the same mindset I bring to penetration testing.
 
+## Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/fakhrasy/zeta-super-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fakhrasy&repo=zeta-super-app&theme=tokyonight&hide_border=true" alt="ZETA Super-App" /></a>
+<a href="https://github.com/fakhrasy/security-writeups"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fakhrasy&repo=security-writeups&theme=tokyonight&hide_border=true" alt="Security Writeups" /></a>
+
+<a href="https://github.com/fakhrasy/bimbel-smart"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fakhrasy&repo=bimbel-smart&theme=tokyonight&hide_border=true" alt="Bimbel Smart" /></a>
+<a href="https://github.com/fakhrasy/qr-offline-file-transfer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=fakhrasy&repo=qr-offline-file-transfer&theme=tokyonight&hide_border=true" alt="QR Offline File Transfer" /></a>
+
+</div>
+
+| Project | Why it matters | Try it |
+| --- | --- | --- |
+| **ZETA Super-App** | Solo-built live platform: 43 use cases, 27 entities, 4 roles, 24+ releases | [Live app](https://zetaapp.my.id) · [Code](https://github.com/fakhrasy/zeta-super-app) |
+| **Security Writeups** | Documented SQL injection (CWE-89, CVSS 9.8) and brute-force (CWE-307) case studies with OWASP checklist | [Read](https://github.com/fakhrasy/security-writeups) |
+| **Bimbel Smart** | Role-based tutoring platform for students, parents, tutors, admins | [Demo](https://bimbelsmart.netlify.app) · [Code](https://github.com/fakhrasy/bimbel-smart) |
+| **QR Offline File Transfer** | Research benchmark of 4 animated-QR transfer tools | [Notebook](https://github.com/fakhrasy/qr-offline-file-transfer) |
+
 ## Projects
 
 | Project | What it is | Links |
 | --- | --- | --- |
 | **ZETA Super-App** | Live super-app: marketplace, food, rides, courier, simulated payments (CodeIgniter 4 + React) | [Live](https://zetaapp.my.id) · [Repo](https://github.com/fakhrasy/zeta-super-app) |
 | **Bimbel Smart** | Tutoring center web app with role-based dashboards for students, parents, tutors, and admins (React + TypeScript + Vite + Tailwind) | [Demo](https://bimbelsmart.netlify.app) · [Repo](https://github.com/fakhrasy/bimbel-smart) |
-| **Campus News Writing** | Weekly Digital Entrepreneur news articles for Cyber University's news team | [LinkedIn](https://www.linkedin.com/in/fakhri-rasyid-015b1929b/) |
+| **Campus News Writing** | Weekly Digital Entrepreneur news articles for Cyber University's news team | [LinkedIn](https://www.linkedin.com/in/fakhri-rasyid/) |
+
+## Coursework Projects
+
+Selected university coursework, cleaned up and documented as standalone repositories:
+
+| Repository | Description | Stack |
+| --- | --- | --- |
+| **[security-writeups](https://github.com/fakhrasy/security-writeups)** | Web application security writeups: SQL injection and brute-force case studies, CTF reflection, OWASP Top 10 checklist, and responsible-disclosure notes | ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white) |
+| **[qr-offline-file-transfer](https://github.com/fakhrasy/qr-offline-file-transfer)** | Research benchmark of offline file transfer via animated QR codes, comparing Decimen, libcimbar, txqr, and airgapped-qr-code-transfer | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **[credit-scoring-crisp-dm](https://github.com/fakhrasy/credit-scoring-crisp-dm)** | Credit scoring with the CRISP-DM methodology on the Statlog German Credit dataset, using a cost-sensitive Random Forest model | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **[django-blog-imk](https://github.com/fakhrasy/django-blog-imk)** | Django blog and class roster web app built for the Human-Computer Interaction course | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) |
+| **[freal-ci4](https://github.com/fakhrasy/freal-ci4)** | FReal, a CodeIgniter 4 buy-and-sell web app with form validation and receipts, built for the Web Programming course | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white) |
 
 ## Education
 
-- **Cyber University (Universitas Siber Indonesia)** — Bachelor's degree, Information Systems and Technology (Sistem dan Teknologi Informasi), 2024 – Present · **GPA 3.89/4.00**
+- **Cyber University (Universitas Siber Indonesia)** — Bachelor's degree, Information Systems and Technology (Sistem dan Teknologi Informasi), 2024 – Present · **GPA 3.88/4.00**
 - **SMK Budhi Warman II** — Vocational High School, Multimedia, 2021 – 2024
 
 ## Organizations & Honors
@@ -179,6 +225,30 @@ ZETA is a super-app I built solo to learn how large consumer platforms work end 
 - **DECOMPE** — IT & Logistics
 - **Registered Copyright (Surat Pencatatan Ciptaan), 2026** — digital-footprint and hoax-detection training material for Panti Al Hasanat
 - **CTF Participant** — Waskita Manunggal Siber 2026
+- **Smart Scholarship (Beasiswa Cerdas), Cyber University** — invitation-path scholarship recipient, 2024
+
+## What I'm Looking For
+
+- **Cybersecurity internships** — penetration testing, vulnerability assessment, or security operations teams where I can test, document, and learn from senior engineers.
+- **Full-stack internships** — product teams shipping real web applications with CodeIgniter, React, or similar stacks.
+- **Mentorship and community** — CTF teammates, security study groups, and open-source maintainers to learn from.
+- **Location** — Jakarta on-site or remote. Available around my university schedule.
+
+If your team values people who can both build a feature and think about how it can be abused, I would love to talk.
+
+## Currently Learning
+
+- **Web application security depth** — systematic OWASP Top 10 testing, authentication and session attacks, API security.
+- **Linux and networking fundamentals** — the base layer under every security tool I use.
+- **Entry-level security certification preparation** — structured study toward a recognized credential.
+- **Secure software design** — threat modeling and abuse-case thinking applied to my own products.
+
+## Open Source & Community
+
+- **Security writeups** — I publish sanitized case studies, checklists, and responsible-disclosure notes so other students can learn from real findings: [security-writeups](https://github.com/fakhrasy/security-writeups).
+- **Coursework in the open** — cleaned-up, documented university projects (QR research, credit scoring, Django, CodeIgniter) as standalone repositories.
+- **Campus community** — HIMASTI creative innovation division, UKM Coding PRP staff, DECOMPE IT & logistics, and weekly Digital Entrepreneur news writing.
+- **Next** — contribute to open-source security tooling and documentation.
 
 ## Roadmap
 
@@ -229,8 +299,10 @@ Jakarta, Indonesia. Open to on-site roles in Jakarta and remote collaboration.
 
 ## Contact
 
+**Open to cybersecurity and full-stack internship opportunities.** The fastest way to reach me is email or LinkedIn — I reply to every serious opportunity.
+
 - **Email:** [fakhrasy12@gmail.com](mailto:fakhrasy12@gmail.com)
-- **LinkedIn:** [linkedin.com/in/fakhri-rasyid-015b1929b](https://www.linkedin.com/in/fakhri-rasyid-015b1929b/)
+- **LinkedIn:** [linkedin.com/in/fakhri-rasyid](https://www.linkedin.com/in/fakhri-rasyid/)
 - **GitHub:** [github.com/fakhrasy](https://github.com/fakhrasy)
 - **Live app:** [zetaapp.my.id](https://zetaapp.my.id)
 
