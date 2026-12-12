@@ -33,6 +33,7 @@
 | Security exposure | Company visit to **BSSN** (Indonesia's National Cyber and Crypto Agency) |
 | Secure development | Committee, **Building Secure Software** webinar (2026) |
 | Full-stack delivery | **ZETA** super-app live at [zetaapp.my.id](https://zetaapp.my.id), 24+ releases |
+| Certification | **BNSP Certificate of Competence** — Junior Graphic Design Operator (2024–2027) |
 
 <div align="center">
 
@@ -54,9 +55,9 @@
 - [Security Methodology](#security-methodology)
 - [Case Study: ZETA Super-App](#case-study-zeta-super-app)
 - [Featured Projects](#featured-projects)
-- [Projects](#projects)
 - [Coursework Projects](#coursework-projects)
 - [Education](#education)
+- [Certifications](#certifications)
 - [Organizations & Honors](#organizations--honors)
 - [What I'm Looking For](#what-im-looking-for)
 - [Currently Learning](#currently-learning)
@@ -91,6 +92,10 @@ My background in multimedia (vocational school, video editing internship) also s
 - **Product Engineering** — multi-role dashboards, checkout and payment flows, release management
 - **Technical Communication** — penetration-testing reports, journal writing, campus news writing
 
+### What I am not claiming yet
+
+Mobile application security testing, cloud security at scale, and binary or reverse engineering. I would rather name the gaps now than have them discovered later — they are on my learning roadmap, not in my skill claims.
+
 ## Tech Stack
 
 **Security**
@@ -98,7 +103,7 @@ My background in multimedia (vocational school, video editing internship) also s
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![SQL Injection](https://img.shields.io/badge/SQL%20Injection-CC2222?style=for-the-badge&logo=databricks&logoColor=white)
+![SQL Injection](https://img.shields.io/badge/SQL%20Injection-CC2222?style=for-the-badge&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 **Languages**
@@ -122,7 +127,7 @@ My background in multimedia (vocational school, video editing internship) also s
 ![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logoColor=white)
 
 **Tools**
 
@@ -193,14 +198,6 @@ ZETA is a super-app I built solo to learn how large consumer platforms work end 
 | **Bimbel Smart** | Role-based tutoring platform for students, parents, tutors, admins | [Demo](https://bimbelsmart.netlify.app) · [Code](https://github.com/fakhrasy/bimbel-smart) |
 | **QR Offline File Transfer** | Research benchmark of 4 animated-QR transfer tools | [Notebook](https://github.com/fakhrasy/qr-offline-file-transfer) |
 
-## Projects
-
-| Project | What it is | Links |
-| --- | --- | --- |
-| **ZETA Super-App** | Live super-app: marketplace, food, rides, courier, simulated payments (CodeIgniter 4 + React) | [Live](https://zetaapp.my.id) · [Repo](https://github.com/fakhrasy/zeta-super-app) |
-| **Bimbel Smart** | Tutoring center web app with role-based dashboards for students, parents, tutors, and admins (React + TypeScript + Vite + Tailwind) | [Demo](https://bimbelsmart.netlify.app) · [Repo](https://github.com/fakhrasy/bimbel-smart) |
-| **Campus News Writing** | Weekly Digital Entrepreneur news articles for Cyber University's news team | [LinkedIn](https://www.linkedin.com/in/fakhri-rasyid/) |
-
 ## Coursework Projects
 
 Selected university coursework, cleaned up and documented as standalone repositories:
@@ -215,8 +212,16 @@ Selected university coursework, cleaned up and documented as standalone reposito
 
 ## Education
 
-- **Cyber University (Universitas Siber Indonesia)** — Bachelor's degree, Information Systems and Technology (Sistem dan Teknologi Informasi), 2024 – Present · **GPA 3.88/4.00**
+- **Cyber University (Universitas Siber Indonesia)** — Bachelor's degree, Information Systems and Technology (Sistem dan Teknologi Informasi), 2024 – Present (expected graduation 2028) · **GPA 3.88/4.00**
 - **SMK Budhi Warman II** — Vocational High School, Multimedia, 2021 – 2024
+
+## Certifications
+
+| Credential | Issuer | Valid |
+| --- | --- | --- |
+| **BNSP Certificate of Competence — Graphic Designer** (Junior Graphic Design Operator scheme) | LSP SMK Negeri 51 Jakarta, on behalf of BNSP | May 2024 – May 2027 |
+
+Certified competency units cover visual direction, visual asset creation, and multimedia asset collection, databasing, and distribution — the design foundation behind my product UI and documentation work. A security-focused certification is in preparation (see Currently Learning).
 
 ## Organizations & Honors
 
@@ -226,7 +231,6 @@ Selected university coursework, cleaned up and documented as standalone reposito
 - **Registered Copyright (Surat Pencatatan Ciptaan), 2026** — digital-footprint and hoax-detection training material for Panti Al Hasanat
 - **CTF Participant** — Waskita Manunggal Siber 2026
 - **Smart Scholarship (Beasiswa Cerdas), Cyber University** — invitation-path scholarship recipient, 2024
-- **BNSP Certificate of Competence, Graphic Designer** — Junior Graphic Design Operator scheme, LSP SMK Negeri 51 Jakarta, issued May 2024, valid until May 2027
 
 ## What I'm Looking For
 
@@ -241,7 +245,7 @@ If your team values people who can both build a feature and think about how it c
 
 - **Web application security depth** — systematic OWASP Top 10 testing, authentication and session attacks, API security.
 - **Linux and networking fundamentals** — the base layer under every security tool I use.
-- **Entry-level security certification preparation** — structured study toward a recognized credential.
+- **Entry-level security certification preparation** — structured study toward a recognized security credential, building on my existing BNSP competence certificate.
 - **Secure software design** — threat modeling and abuse-case thinking applied to my own products.
 
 ## Open Source & Community
@@ -256,7 +260,7 @@ If your team values people who can both build a feature and think about how it c
 - **2026** — Deepen web application security: structured OWASP Top 10 practice, more CTFs, and responsible-disclosure write-ups.
 - **2026** — Prepare for entry-level security certifications and strengthen Linux and networking fundamentals.
 - **2027** — Internship in cybersecurity or full-stack development; contribute to open-source security tooling.
-- **2027** — Graduate with a security-focused final project and a portfolio of documented findings and shipped products.
+- **2028** — Graduate with a security-focused final project and a portfolio of documented findings and shipped products.
 
 ## GitHub Analytics
 
@@ -300,7 +304,7 @@ Jakarta, Indonesia. Open to on-site roles in Jakarta and remote collaboration.
 
 ## Contact
 
-**Open to cybersecurity and full-stack internship opportunities.** The fastest way to reach me is email or LinkedIn — I reply to every serious opportunity.
+**Open to cybersecurity and full-stack internship opportunities.** The fastest way to reach me is email or LinkedIn — I reply to every serious opportunity, typically within 48 hours.
 
 - **Email:** [fakhrasy12@gmail.com](mailto:fakhrasy12@gmail.com)
 - **LinkedIn:** [linkedin.com/in/fakhri-rasyid](https://www.linkedin.com/in/fakhri-rasyid/)
