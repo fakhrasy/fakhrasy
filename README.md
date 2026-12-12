@@ -272,7 +272,7 @@ If your team values people who can both build a feature and think about how it c
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fakhrasy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&include_all_commits=true" alt="Fakhri's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=fakhrasy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="Fakhri's GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakhrasy&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top languages" />
 
 <picture>
