@@ -59,6 +59,7 @@
 - [Education](#education)
 - [Certifications](#certifications)
 - [Organizations & Honors](#organizations--honors)
+- [Languages](#languages)
 - [What I'm Looking For](#what-im-looking-for)
 - [Currently Learning](#currently-learning)
 - [Open Source & Community](#open-source--community)
@@ -231,6 +232,11 @@ Certified competency units cover visual direction, visual asset creation, and mu
 - **Registered Copyright (Surat Pencatatan Ciptaan), 2026** — digital-footprint and hoax-detection training material for Panti Al Hasanat
 - **CTF Participant** — Waskita Manunggal Siber 2026
 - **Smart Scholarship (Beasiswa Cerdas), Cyber University** — invitation-path scholarship recipient, 2024
+
+## Languages
+
+- **Indonesian** — Native
+- **English** — Basic
 
 ## What I'm Looking For
 
