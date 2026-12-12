@@ -206,6 +206,11 @@ ZETA is a super-app I built solo to learn how large consumer platforms work end 
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/fakhrasy/fakhrasy/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
+<p align="center">
+  <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/fakhrasy/fakhrasy/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+</p>
+
+
 </div>
 
 ## FAQ
