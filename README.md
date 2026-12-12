@@ -272,14 +272,8 @@ If your team values people who can both build a feature and think about how it c
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=fakhrasy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Fakhri's GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=fakhrasy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&include_all_commits=true" alt="Fakhri's GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakhrasy&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=fakhrasy&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=fakhrasy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fakhrasy&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fakhrasy/fakhrasy/output/github-contribution-grid-snake-dark.svg" />
