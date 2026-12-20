@@ -45,8 +45,15 @@
 
 </div>
 
+## Sedang Fokus / Currently Focused
+
+- **Cisco Networking Basics** — free Networking Academy course, building on my Cisco Introduction to Cybersecurity badge.
+- **Web penetration testing** — systematic OWASP Top 10 practice with Burp Suite on Kali Linux, documented as sanitized writeups.
+- **ZETA** — shipping and hardening my live super-app at [zetaapp.my.id](https://zetaapp.my.id).
+
 ## Table of Contents
 
+- [Sedang Fokus / Currently Focused](#sedang-fokus--currently-focused)
 - [Summary](#summary)
 - [How I Work](#how-i-work)
 - [Core Competencies](#core-competencies)
@@ -107,7 +114,7 @@ Mobile application security testing, cloud security at scale, and binary or reve
 ![SQL Injection](https://img.shields.io/badge/SQL%20Injection-CC2222?style=for-the-badge&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**Languages**
+**Dev**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -115,7 +122,7 @@ Mobile application security testing, cloud security at scale, and binary or reve
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frontend**
+
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -123,7 +130,7 @@ Mobile application security testing, cloud security at scale, and binary or reve
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Backend & Data**
+**Infra**
 
 ![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -274,6 +281,8 @@ If your team values people who can both build a feature and think about how it c
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=fakhrasy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true" alt="Fakhri's GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fakhrasy&layout=compact&theme=tokyonight&hide_border=true&count_private=true" alt="Top languages" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=fakhrasy&bg_color=050505&color=f5efe4&line=cc2222&point=f5c542&area=true&area_color=8b0000&hide_border=true" alt="GitHub activity graph" width="100%" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fakhrasy/fakhrasy/output/github-contribution-grid-snake-dark.svg" />
